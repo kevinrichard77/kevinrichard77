@@ -50,6 +50,14 @@ I'm an AI & Data Science student interested in exploring how technology and data
 - Problem Solving
 
 ---
+## 🔎 Find Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([(https://www.linkedin.com/in/kevin-richard-11103b425?utm_source=share_via&utm_content=profile&utm_medium=member_android)])
+
+</div>
+
 
 ## 🌱 My Approach
 
