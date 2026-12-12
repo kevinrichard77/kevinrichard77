@@ -23,7 +23,6 @@ I'm an AI & Data Science student interested in exploring how technology and data
 - 🧠 Developing programming and problem-solving skills
 - 🌱 Always curious to learn and explore new technologies
 
----
 
 ## ⚡ Languages & Tools
 
@@ -40,7 +39,6 @@ I'm an AI & Data Science student interested in exploring how technology and data
 </p>
 
 
-
 ## 📚 Areas of Interest
 
 - Artificial Intelligence & Machine Learning
@@ -49,15 +47,11 @@ I'm an AI & Data Science student interested in exploring how technology and data
 - Software Development
 - Problem Solving
 
----
 ## 🔎 Find Me
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([(https://www.linkedin.com/in/kevin-richard-11103b425?utm_source=share_via&utm_content=profile&utm_medium=member_android)])
-
-</div>
-
+<a href="https://www.linkedin.com/in/kevin-richard-11103b425?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+  <img src="https://img.icons8.com/?size=100&id=13930&format=png&color=000000" alt="LinkedIn" height="63"  />
+</a>
 
 ## 🌱 My Approach
 
